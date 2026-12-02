@@ -1,0 +1,318 @@
+[
+  {
+    "referencia_modelo": "TERMOPRO-PROTC-A",
+    "nombre": "Protector de colchón termorregulador Termopro",
+    "tipo": "Protector",
+    "marca": "Textura",
+    "composicion": "100% algodón",
+    "caracteristicas": "Tecnología termorreguladora: absorbe, almacena y libera el calor corporal (microclima de confort).",
+    "confeccion": "No indicado",
+    "color": "Blanco",
+    "url": "https://www.textura-interiors.com/products/protector-colchon-100-algodon-termopro-blanco-adulto-cama",
+    "precio_oferta_desde_eur": 68.99,
+    "variantes": [
+      {
+        "talla": "Cama 80-90cm",
+        "sku": "TREMOPRO/90X200/BCO",
+        "medida": "90x200 cm",
+        "pvp_eur": 81,
+        "disponible": true,
+        "peso_g": 550
+      },
+      {
+        "talla": "Cama 135-140cm",
+        "sku": "TREMOPRO/135X200/BCO",
+        "medida": "135x200 cm",
+        "pvp_eur": 100,
+        "disponible": true,
+        "peso_g": 650
+      },
+      {
+        "talla": "Cama 150-160cm",
+        "sku": "TREMOPRO/150X200/BCO",
+        "medida": "150x200 cm",
+        "pvp_eur": 109,
+        "disponible": true,
+        "peso_g": 750
+      },
+      {
+        "talla": "Cama 180-200cm",
+        "sku": "TREMOPRO/180X200/BCO",
+        "medida": "180x200 cm",
+        "pvp_eur": 132,
+        "disponible": true,
+        "peso_g": 850
+      }
+    ]
+  },
+  {
+    "referencia_modelo": "CAIRO-PROTC-A",
+    "nombre": "Protector de colchón acolchado Cairo",
+    "tipo": "Protector",
+    "marca": "Textura",
+    "composicion": "Batista 100% algodón; relleno poliéster",
+    "caracteristicas": "Ajustable, acolchado 120 g, reversible.",
+    "confeccion": "No indicado",
+    "color": "Blanco",
+    "url": "https://www.textura-interiors.com/products/protector-colchon-100-algodon-cairo-blanco-adulto-cama",
+    "precio_oferta_desde_eur": 36.99,
+    "variantes": [
+      {
+        "talla": "Cama 80-90cm",
+        "sku": "CAIRO/N90X190/BCO",
+        "medida": "90x190 cm",
+        "pvp_eur": 41,
+        "disponible": true,
+        "peso_g": 1011
+      },
+      {
+        "talla": "Cama 135-140cm",
+        "sku": "CAIRO/N135X190/BCO",
+        "medida": "135x190 cm",
+        "pvp_eur": 55,
+        "disponible": true,
+        "peso_g": 1228
+      },
+      {
+        "talla": "Cama 150-160cm",
+        "sku": "CAIRO/N150X190/BCO",
+        "medida": "150x190 cm",
+        "pvp_eur": 58,
+        "disponible": true,
+        "peso_g": 1287
+      },
+      {
+        "talla": "Cama 180-200cm",
+        "sku": "CAIRO/N180X200/BCO",
+        "medida": "180x200 cm",
+        "pvp_eur": 74,
+        "disponible": false,
+        "peso_g": 1676
+      }
+    ]
+  },
+  {
+    "referencia_modelo": "ANPROT-PROTC-A",
+    "nombre": "Protector de colchón rizo antiácaros Anprot",
+    "tipo": "Protector",
+    "marca": "Textura",
+    "composicion": "Rizo elástico, mezcla de algodón",
+    "caracteristicas": "Ajustable; tratamiento antiácaros y antibacterias.",
+    "confeccion": "España",
+    "color": "Blanco",
+    "url": "https://www.textura-interiors.com/products/protector-colchon-algodon-anprot-blanco-adulto-cama",
+    "precio_oferta_desde_eur": 29.99,
+    "variantes": [
+      {
+        "talla": "Cama 80-90cm",
+        "sku": "ANPROT/N90/UNI",
+        "medida": "90 cm (largo no indicado)",
+        "pvp_eur": 33,
+        "disponible": true,
+        "peso_g": 680
+      },
+      {
+        "talla": "Cama 135-140cm",
+        "sku": "ANPROT/N135/UNI",
+        "medida": "135 cm (largo no indicado)",
+        "pvp_eur": 40,
+        "disponible": true,
+        "peso_g": 847
+      },
+      {
+        "talla": "Cama 150-160cm",
+        "sku": "ANPROT/N150/UNI",
+        "medida": "150 cm (largo no indicado)",
+        "pvp_eur": 44,
+        "disponible": true,
+        "peso_g": 879
+      },
+      {
+        "talla": "Cama 180-200cm",
+        "sku": "ANPROT/N180/UNI",
+        "medida": "180 cm (largo no indicado)",
+        "pvp_eur": 50,
+        "disponible": true,
+        "peso_g": 1043
+      }
+    ]
+  },
+  {
+    "referencia_modelo": "ELASTICA-FCOLC-A",
+    "nombre": "Funda de colchón tejido elástico Elastica",
+    "tipo": "Funda",
+    "marca": "Textura",
+    "composicion": "Algodón (tejido elástico)",
+    "caracteristicas": "Elástico en ambas direcciones; se adapta a distintos altos de colchón.",
+    "confeccion": "España",
+    "color": "Blanco",
+    "url": "https://www.textura-interiors.com/products/funda-colchon-algodon-elastica-blanco-adulto-cama",
+    "precio_oferta_desde_eur": 38.99,
+    "variantes": [
+      {
+        "talla": "Cama 80-90cm",
+        "sku": "ELASTICA/90X190/BCO",
+        "medida": "90x190 cm",
+        "pvp_eur": 43,
+        "disponible": true,
+        "peso_g": 500
+      },
+      {
+        "talla": "Cama 135-140cm",
+        "sku": "ELASTICA/135X190/BCO",
+        "medida": "135x190 cm",
+        "pvp_eur": 54,
+        "disponible": true,
+        "peso_g": 750
+      },
+      {
+        "talla": "Cama 150-160cm",
+        "sku": "ELASTICA/150X190/BCO",
+        "medida": "150x190 cm",
+        "pvp_eur": 55,
+        "disponible": true,
+        "peso_g": 850
+      },
+      {
+        "talla": "Cama 180-200cm",
+        "sku": "ELASTICA/180X200/BCO",
+        "medida": "180x200 cm",
+        "pvp_eur": 81,
+        "disponible": true,
+        "peso_g": 1000
+      }
+    ]
+  },
+  {
+    "referencia_modelo": "BAMBU-PROTC-A",
+    "nombre": "Protector de colchón bambú Bambu",
+    "tipo": "Protector",
+    "marca": "Textura",
+    "composicion": "Punto 100% bambú",
+    "caracteristicas": "Ajustable tipo bajera; impermeable, transpirable y antiácaros.",
+    "confeccion": "España",
+    "color": "Blanco",
+    "url": "https://www.textura-interiors.com/products/protector-colchon-bambu-bambu-blanco-adulto-cama",
+    "precio_oferta_desde_eur": 38.99,
+    "variantes": [
+      {
+        "talla": "Cama 80-90cm",
+        "sku": "BAMBU/N90X190/BCO",
+        "medida": "90x190 cm",
+        "pvp_eur": 43,
+        "disponible": true,
+        "peso_g": 567
+      },
+      {
+        "talla": "Cama 135-140cm",
+        "sku": "BAMBU/N135X190/BCO",
+        "medida": "135x190 cm",
+        "pvp_eur": 52,
+        "disponible": true,
+        "peso_g": 747
+      },
+      {
+        "talla": "Cama 150-160cm",
+        "sku": "BAMBU/N150X190/BCO",
+        "medida": "150x190 cm",
+        "pvp_eur": 54,
+        "disponible": true,
+        "peso_g": 814
+      },
+      {
+        "talla": "160",
+        "sku": "BAMBU/160X200/BCO",
+        "medida": "160x200 cm",
+        "pvp_eur": 57,
+        "disponible": true,
+        "peso_g": 1
+      },
+      {
+        "talla": "Cama 180-200cm",
+        "sku": "BAMBU/N180X200/BCO",
+        "medida": "180x200 cm",
+        "pvp_eur": 64,
+        "disponible": true,
+        "peso_g": 915
+      },
+      {
+        "talla": "Cama de 200cm",
+        "sku": "BAMBU/200X200/BCO",
+        "medida": "200x200 cm",
+        "pvp_eur": 70,
+        "disponible": true,
+        "peso_g": 1
+      }
+    ]
+  },
+  {
+    "referencia_modelo": "OMAPU-PROTC-A",
+    "nombre": "Protector de colchón impermeable Omapu",
+    "tipo": "Protector",
+    "marca": "Textura",
+    "composicion": "Rizo de algodón + capa plastificada inferior",
+    "caracteristicas": "Impermeable y transpirable; antibacterias y antiácaros; ajustable tipo bajera.",
+    "confeccion": "España",
+    "color": "Blanco",
+    "url": "https://www.textura-interiors.com/products/protector-colchon-100-algodon-omapu-blanco-adulto-cama",
+    "precio_oferta_desde_eur": 29.99,
+    "variantes": [
+      {
+        "talla": "SGOMA",
+        "sku": "OMAPU/N80X190/BCO",
+        "medida": "80x190 cm",
+        "pvp_eur": 33,
+        "disponible": true,
+        "peso_g": 606
+      },
+      {
+        "talla": "Cama 80-90cm",
+        "sku": "OMAPU/N90X190/BCO",
+        "medida": "90x190 cm",
+        "pvp_eur": 36,
+        "disponible": true,
+        "peso_g": 602
+      },
+      {
+        "talla": "Cama 105-120cm",
+        "sku": "OMAPU/N105X190/BCO",
+        "medida": "105x190 cm",
+        "pvp_eur": 40,
+        "disponible": true,
+        "peso_g": 717
+      },
+      {
+        "talla": "Cama 135-140cm",
+        "sku": "OMAPU/N135X190/BCO",
+        "medida": "135x190 cm",
+        "pvp_eur": 47,
+        "disponible": true,
+        "peso_g": 826
+      },
+      {
+        "talla": "Cama 150-160cm",
+        "sku": "OMAPU/N150X190/BCO",
+        "medida": "150x190 cm",
+        "pvp_eur": 51,
+        "disponible": true,
+        "peso_g": 826
+      },
+      {
+        "talla": "160",
+        "sku": "OMAPU/N160X200/BCO",
+        "medida": "160x200 cm",
+        "pvp_eur": 51,
+        "disponible": false,
+        "peso_g": 928
+      },
+      {
+        "talla": "Cama 180-200cm",
+        "sku": "OMAPU/N180X200/BCO",
+        "medida": "180x200 cm",
+        "pvp_eur": 58,
+        "disponible": false,
+        "peso_g": 998
+      }
+    ]
+  }
+]
